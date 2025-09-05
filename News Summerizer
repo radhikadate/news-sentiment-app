@@ -1,0 +1,14 @@
+News Summerizer
+
+Given the news topic
+
+1. Find n most recent tweets about the topic and analyse the n major sentiments. Find out percentage of tweets that fall under each sentiment
+Present it in the graphical format
+
+2. Go to 10 most popular news websites from the same country as the news, find out 2 major sentiments , plot a graph
+
+3. Go to 10 most popular news websites from any other countries that the country where the incident in the news has taken place, find 2 major sentiments, plot a graph
+
+4. Go to 10 most popular news websites from the users host country , analyse the sentiment 
+
+We want to build this app using agentic AI 
